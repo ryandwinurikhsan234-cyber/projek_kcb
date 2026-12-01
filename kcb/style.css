@@ -1,0 +1,126 @@
+:root {
+        --primary-color: #4F46E5;
+        --primary-hover: #4338CA;
+        --bg-color: #F3F4F6;
+        --card-bg: #FFFFFF;
+        --text-main: #1F2937;
+        --text-muted: #6B7280;
+    }
+
+    body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        background-color: var(--bg-color);
+        color: var(--text-main);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        margin: 0;
+        padding: 20px;
+    }
+
+    .container {
+        background-color: var(--card-bg);
+        padding: 40px;
+        border-radius: 12px;
+        box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        width: 100%;
+        max-width: 600px;
+        /* Diperlebar sedikit untuk hasil laptop */
+    }
+
+    .header {
+        text-align: center;
+        margin-bottom: 30px;
+    }
+
+    .header h1 {
+        margin: 0 0 10px 0;
+        font-size: 24px;
+        color: var(--primary-color);
+    }
+
+    .header p {
+        margin: 0;
+        font-size: 14px;
+        color: var(--text-muted);
+    }
+
+    .form-group {
+        margin-bottom: 20px;
+    }
+
+    .form-group label {
+        display: block;
+        margin-bottom: 8px;
+        font-weight: 600;
+        font-size: 14px;
+    }
+
+    .form-group select {
+        width: 100%;
+        padding: 12px;
+        border: 1px solid #D1D5DB;
+        border-radius: 8px;
+        font-size: 14px;
+    }
+
+    .btn-submit {
+        width: 100%;
+        padding: 14px;
+        background-color: var(--primary-color);
+        color: white;
+        border: none;
+        border-radius: 8px;
+        font-size: 16px;
+        font-weight: 600;
+        cursor: pointer;
+    }
+
+    .btn-submit:hover {
+        background-color: var(--primary-hover);
+    }
+
+    /* CSS BARU UNTUK HASIL REKOMENDASI */
+    .result-container {
+        margin-top: 30px;
+        padding-top: 20px;
+        border-top: 2px dashed #E5E7EB;
+    }
+
+    .laptop-card {
+        display: flex;
+        gap: 15px;
+        margin-bottom: 15px;
+        padding: 15px;
+        border: 1px solid #E5E7EB;
+        border-radius: 8px;
+        background-color: #F9FAFB;
+    }
+
+    .laptop-img {
+        width: 100px;
+        height: 100px;
+        object-fit: contain;
+        background-color: white;
+        border-radius: 4px;
+    }
+
+    .laptop-info h3 {
+        margin: 0 0 5px 0;
+        font-size: 16px;
+        color: var(--text-main);
+    }
+
+    .laptop-info .harga {
+        font-weight: bold;
+        color: #059669;
+        margin: 0 0 5px 0;
+    }
+
+    .laptop-info .spek {
+        font-size: 12px;
+        color: var(--text-muted);
+        margin: 0;
+        line-height: 1.4;
+    }
